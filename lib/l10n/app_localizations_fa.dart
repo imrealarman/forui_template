@@ -130,4 +130,18 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get overflowActionSchedule => 'زمان‌بندی';
+
+  @override
+  String get shineBorderDemoTitle => 'حاشیه درخشان';
+
+  @override
+  String get shineBorderDemoSubtitle =>
+      'حاشیه گرادیانی متحرک با رنگ و سرعت قابل تنظیم.';
+
+  @override
+  String get shineBorderCardTitle => 'Shine Border';
+
+  @override
+  String get shineBorderCardDescription =>
+      'یک هایلایت شعاعی متحرک دور لبه کارت حرکت می‌کند.';
 }

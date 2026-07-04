@@ -319,6 +319,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Schedule'**
   String get overflowActionSchedule;
+
+  /// No description provided for @shineBorderDemoTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Shine border'**
+  String get shineBorderDemoTitle;
+
+  /// No description provided for @shineBorderDemoSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Animated gradient border overlay with configurable colors and speed.'**
+  String get shineBorderDemoSubtitle;
+
+  /// No description provided for @shineBorderCardTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Shine Border'**
+  String get shineBorderCardTitle;
+
+  /// No description provided for @shineBorderCardDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'A moving radial highlight travels around the card edge.'**
+  String get shineBorderCardDescription;
 }
 
 class _AppLocalizationsDelegate

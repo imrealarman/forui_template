@@ -36,5 +36,9 @@
   "overflowActionPreview": "پیش‌نمایش",
   "overflowActionPin": "سنجاق",
   "overflowActionBranch": "شاخه",
-  "overflowActionSchedule": "زمان‌بندی"
+  "overflowActionSchedule": "زمان‌بندی",
+  "shineBorderDemoTitle": "حاشیه درخشان",
+  "shineBorderDemoSubtitle": "حاشیه گرادیانی متحرک با رنگ و سرعت قابل تنظیم.",
+  "shineBorderCardTitle": "Shine Border",
+  "shineBorderCardDescription": "یک هایلایت شعاعی متحرک دور لبه کارت حرکت می‌کند."
 }

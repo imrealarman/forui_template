@@ -7,6 +7,7 @@ import 'package:base_flutter/core/routing/routes.dart';
 import 'package:base_flutter/l10n/app_localizations.dart';
 import 'package:base_flutter/shared/widgets/animated_toast_stack/animated_toast_stack_preview.dart';
 import 'package:base_flutter/shared/widgets/overflow_actions/overflow_actions_preview.dart';
+import 'package:base_flutter/shared/widgets/shine_border/shine_border_preview.dart';
 import 'package:base_flutter/shared/widgets/app_text.dart';
 import 'package:base_flutter/shared/widgets/base_page.dart';
 
@@ -44,6 +45,7 @@ class _HomePageState extends ConsumerState<HomePage> {
             ),
             const AnimatedToastStackPreview(),
             const OverflowActionsPreview(),
+            const ShineBorderPreview(),
             FTextField(label: Text('عنوان'), hint: 'عنوان'),
           ],
         ),

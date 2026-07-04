@@ -130,4 +130,18 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get overflowActionSchedule => 'Schedule';
+
+  @override
+  String get shineBorderDemoTitle => 'Shine border';
+
+  @override
+  String get shineBorderDemoSubtitle =>
+      'Animated gradient border overlay with configurable colors and speed.';
+
+  @override
+  String get shineBorderCardTitle => 'Shine Border';
+
+  @override
+  String get shineBorderCardDescription =>
+      'A moving radial highlight travels around the card edge.';
 }

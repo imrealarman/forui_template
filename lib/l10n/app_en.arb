@@ -57,5 +57,9 @@
   "overflowActionPreview": "Preview",
   "overflowActionPin": "Pin",
   "overflowActionBranch": "Branch",
-  "overflowActionSchedule": "Schedule"
+  "overflowActionSchedule": "Schedule",
+  "shineBorderDemoTitle": "Shine border",
+  "shineBorderDemoSubtitle": "Animated gradient border overlay with configurable colors and speed.",
+  "shineBorderCardTitle": "Shine Border",
+  "shineBorderCardDescription": "A moving radial highlight travels around the card edge."
 }
