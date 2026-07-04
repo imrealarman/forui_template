@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:forui/forui.dart';
-
+import 'package:base_flutter/shared/widgets/animated_toast_stack/animated_toast_overlay.dart';
 import 'package:base_flutter/core/config/app_config.dart';
 import 'package:base_flutter/core/locale/app_locale.dart';
 import 'package:base_flutter/core/routing/app_router.dart';
@@ -40,7 +40,9 @@ class App extends ConsumerWidget {
           ),
           child: FTheme(
             data: isDark ? darkTheme : lightTheme,
-            child: FToaster(child: FTooltipGroup(child: child!)),
+            child: AnimatedToastHost(
+              child: FTooltipGroup(child: child!),
+            ),
           ),
         );
       },

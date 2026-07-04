@@ -51,4 +51,83 @@ class AppLocalizationsFa extends AppLocalizations {
   String productPrice(String price) {
     return '$price تومان';
   }
+
+  @override
+  String get toastDemoTitle => 'نمایش اعلان';
+
+  @override
+  String get toastDemoSubtitle =>
+      'اعلان‌ها روی صفحه ثابت نمایش داده می‌شوند. موقعیت را تغییر دهید تا از همان لبه باز شوند.';
+
+  @override
+  String get toastPromise => 'وعده';
+
+  @override
+  String get toastSuccess => 'موفق';
+
+  @override
+  String get toastError => 'خطا';
+
+  @override
+  String get toastClear => 'پاک کردن';
+
+  @override
+  String get toastPromiseTitle => 'در حال انتشار کامپوننت';
+
+  @override
+  String get toastPromiseDescription => 'بسته‌بندی سورس، پیش‌نمایش و متادیتا .';
+
+  @override
+  String get toastPromiseCompleteTitle => 'انتشار کامل شد';
+
+  @override
+  String get toastPromiseCompleteDescription =>
+      'اعلان از loading به success به‌روزرسانی شد.';
+
+  @override
+  String get toastSuccessTitle => 'کامپوننت منتشر شد';
+
+  @override
+  String get toastSuccessDescription =>
+      'endpoint رجیstry و سورس خام در دسترس است.';
+
+  @override
+  String get toastErrorTitle => 'اسnapshot ناموفق';
+
+  @override
+  String get toastErrorDescription =>
+      'پس از آماده شدن target مرورگر دوباره تلاش کنید.';
+
+  @override
+  String get toastPositionChangedTitle => 'موقعیت تغییر کرد';
+
+  @override
+  String toastPositionChangedDescription(String position) {
+    return 'اعلان‌های جدید از $position باز می‌شوند.';
+  }
+
+  @override
+  String get overflowActionsDemoTitle => 'عملیات سرریز';
+
+  @override
+  String get overflowActionsDemoSubtitle =>
+      'عملیات اصلی همیشه نمایان هستند. برای باز کردن کنترل‌های بیشتر، دکمه را بزنید.';
+
+  @override
+  String get overflowActionsOpen => 'باز کردن نوار عملیات';
+
+  @override
+  String get overflowActionsClose => 'بستن نوار عملیات';
+
+  @override
+  String get overflowActionPreview => 'پیش‌نمایش';
+
+  @override
+  String get overflowActionPin => 'سنجاق';
+
+  @override
+  String get overflowActionBranch => 'شاخه';
+
+  @override
+  String get overflowActionSchedule => 'زمان‌بندی';
 }

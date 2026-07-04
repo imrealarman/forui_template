@@ -26,5 +26,36 @@
         "type": "String"
       }
     }
-  }
+  },
+  "toastDemoTitle": "Open a real toast",
+  "toastDemoSubtitle": "Toasts render fixed on the screen. Change position to open a toast from that edge.",
+  "toastPromise": "Promise",
+  "toastSuccess": "Success",
+  "toastError": "Error",
+  "toastClear": "Clear",
+  "toastPromiseTitle": "Publishing component",
+  "toastPromiseDescription": "Bundling source, preview, and registry metadata.",
+  "toastPromiseCompleteTitle": "Publish complete",
+  "toastPromiseCompleteDescription": "Toast updated in-place from loading to success.",
+  "toastSuccessTitle": "Component published",
+  "toastSuccessDescription": "Registry endpoint and raw source are available.",
+  "toastErrorTitle": "Snapshot failed",
+  "toastErrorDescription": "Retry after the browser target settles.",
+  "toastPositionChangedTitle": "Position changed",
+  "toastPositionChangedDescription": "New toasts open from {position}.",
+  "@toastPositionChangedDescription": {
+    "placeholders": {
+      "position": {
+        "type": "String"
+      }
+    }
+  },
+  "overflowActionsDemoTitle": "Overflow actions",
+  "overflowActionsDemoSubtitle": "Primary actions stay visible. Tap the toggle to spring open extra controls.",
+  "overflowActionsOpen": "Open action rail",
+  "overflowActionsClose": "Collapse action rail",
+  "overflowActionPreview": "Preview",
+  "overflowActionPin": "Pin",
+  "overflowActionBranch": "Branch",
+  "overflowActionSchedule": "Schedule"
 }

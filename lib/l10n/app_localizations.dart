@@ -175,6 +175,150 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{price} Toman'**
   String productPrice(String price);
+
+  /// No description provided for @toastDemoTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Open a real toast'**
+  String get toastDemoTitle;
+
+  /// No description provided for @toastDemoSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Toasts render fixed on the screen. Change position to open a toast from that edge.'**
+  String get toastDemoSubtitle;
+
+  /// No description provided for @toastPromise.
+  ///
+  /// In en, this message translates to:
+  /// **'Promise'**
+  String get toastPromise;
+
+  /// No description provided for @toastSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Success'**
+  String get toastSuccess;
+
+  /// No description provided for @toastError.
+  ///
+  /// In en, this message translates to:
+  /// **'Error'**
+  String get toastError;
+
+  /// No description provided for @toastClear.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear'**
+  String get toastClear;
+
+  /// No description provided for @toastPromiseTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Publishing component'**
+  String get toastPromiseTitle;
+
+  /// No description provided for @toastPromiseDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Bundling source, preview, and registry metadata.'**
+  String get toastPromiseDescription;
+
+  /// No description provided for @toastPromiseCompleteTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Publish complete'**
+  String get toastPromiseCompleteTitle;
+
+  /// No description provided for @toastPromiseCompleteDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Toast updated in-place from loading to success.'**
+  String get toastPromiseCompleteDescription;
+
+  /// No description provided for @toastSuccessTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Component published'**
+  String get toastSuccessTitle;
+
+  /// No description provided for @toastSuccessDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Registry endpoint and raw source are available.'**
+  String get toastSuccessDescription;
+
+  /// No description provided for @toastErrorTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Snapshot failed'**
+  String get toastErrorTitle;
+
+  /// No description provided for @toastErrorDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Retry after the browser target settles.'**
+  String get toastErrorDescription;
+
+  /// No description provided for @toastPositionChangedTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Position changed'**
+  String get toastPositionChangedTitle;
+
+  /// No description provided for @toastPositionChangedDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'New toasts open from {position}.'**
+  String toastPositionChangedDescription(String position);
+
+  /// No description provided for @overflowActionsDemoTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Overflow actions'**
+  String get overflowActionsDemoTitle;
+
+  /// No description provided for @overflowActionsDemoSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Primary actions stay visible. Tap the toggle to spring open extra controls.'**
+  String get overflowActionsDemoSubtitle;
+
+  /// No description provided for @overflowActionsOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'Open action rail'**
+  String get overflowActionsOpen;
+
+  /// No description provided for @overflowActionsClose.
+  ///
+  /// In en, this message translates to:
+  /// **'Collapse action rail'**
+  String get overflowActionsClose;
+
+  /// No description provided for @overflowActionPreview.
+  ///
+  /// In en, this message translates to:
+  /// **'Preview'**
+  String get overflowActionPreview;
+
+  /// No description provided for @overflowActionPin.
+  ///
+  /// In en, this message translates to:
+  /// **'Pin'**
+  String get overflowActionPin;
+
+  /// No description provided for @overflowActionBranch.
+  ///
+  /// In en, this message translates to:
+  /// **'Branch'**
+  String get overflowActionBranch;
+
+  /// No description provided for @overflowActionSchedule.
+  ///
+  /// In en, this message translates to:
+  /// **'Schedule'**
+  String get overflowActionSchedule;
 }
 
 class _AppLocalizationsDelegate

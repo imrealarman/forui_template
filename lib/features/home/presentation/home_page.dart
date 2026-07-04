@@ -5,6 +5,8 @@ import 'package:go_router/go_router.dart';
 
 import 'package:base_flutter/core/routing/routes.dart';
 import 'package:base_flutter/l10n/app_localizations.dart';
+import 'package:base_flutter/shared/widgets/animated_toast_stack/animated_toast_stack_preview.dart';
+import 'package:base_flutter/shared/widgets/overflow_actions/overflow_actions_preview.dart';
 import 'package:base_flutter/shared/widgets/app_text.dart';
 import 'package:base_flutter/shared/widgets/base_page.dart';
 
@@ -24,7 +26,8 @@ class _HomePageState extends ConsumerState<HomePage> {
 
     return _HomeScaffold(
       pageTitle: l10n.homeTitle,
-      body: Center(
+      body: SingleChildScrollView(
+        padding: const EdgeInsets.symmetric(vertical: 24),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           spacing: 16,
@@ -39,6 +42,8 @@ class _HomePageState extends ConsumerState<HomePage> {
               onPress: () => context.push(AppRoutes.products),
               child: Text(l10n.viewProducts),
             ),
+            const AnimatedToastStackPreview(),
+            const OverflowActionsPreview(),
             FTextField(label: Text('عنوان'), hint: 'عنوان'),
           ],
         ),
