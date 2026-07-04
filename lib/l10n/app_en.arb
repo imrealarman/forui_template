@@ -1,0 +1,12 @@
+{
+  "@@locale": "en",
+  "countLabel": "Count: {count}",
+  "@countLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "increase": "Increase"
+}
