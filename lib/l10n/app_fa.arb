@@ -1,5 +1,16 @@
 {
   "@@locale": "fa",
+  "appTitle": "بیس فلاتر",
+  "homeTitle": "خانه",
+  "productsTitle": "محصولات",
   "countLabel": "تعداد: {count}",
-  "increase": "افزایش"
+  "increase": "افزایش",
+  "viewProducts": "مشاهده محصولات",
+  "loading": "در حال بارگذاری…",
+  "retry": "تلاش مجدد",
+  "emptyProductsTitle": "محصولی وجود ندارد",
+  "emptyProductsMessage": "محصولات پس از در دسترس بودن اینجا نمایش داده می‌شوند.",
+  "errorGeneric": "خطایی رخ داد",
+  "errorNetwork": "خطای شبکه. اتصال خود را بررسی کنید.",
+  "productPrice": "{price} تومان"
 }

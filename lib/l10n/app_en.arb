@@ -1,5 +1,8 @@
 {
   "@@locale": "en",
+  "appTitle": "Base Flutter",
+  "homeTitle": "Home",
+  "productsTitle": "Products",
   "countLabel": "Count: {count}",
   "@countLabel": {
     "placeholders": {
@@ -8,5 +11,20 @@
       }
     }
   },
-  "increase": "Increase"
+  "increase": "Increase",
+  "viewProducts": "View products",
+  "loading": "Loading…",
+  "retry": "Retry",
+  "emptyProductsTitle": "No products yet",
+  "emptyProductsMessage": "Products will appear here once available.",
+  "errorGeneric": "Something went wrong",
+  "errorNetwork": "Network error. Check your connection.",
+  "productPrice": "{price} Toman",
+  "@productPrice": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  }
 }

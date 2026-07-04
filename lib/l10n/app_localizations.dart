@@ -98,6 +98,24 @@ abstract class AppLocalizations {
     Locale('fa'),
   ];
 
+  /// No description provided for @appTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Base Flutter'**
+  String get appTitle;
+
+  /// No description provided for @homeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get homeTitle;
+
+  /// No description provided for @productsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Products'**
+  String get productsTitle;
+
   /// No description provided for @countLabel.
   ///
   /// In en, this message translates to:
@@ -109,6 +127,54 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Increase'**
   String get increase;
+
+  /// No description provided for @viewProducts.
+  ///
+  /// In en, this message translates to:
+  /// **'View products'**
+  String get viewProducts;
+
+  /// No description provided for @loading.
+  ///
+  /// In en, this message translates to:
+  /// **'Loading…'**
+  String get loading;
+
+  /// No description provided for @retry.
+  ///
+  /// In en, this message translates to:
+  /// **'Retry'**
+  String get retry;
+
+  /// No description provided for @emptyProductsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No products yet'**
+  String get emptyProductsTitle;
+
+  /// No description provided for @emptyProductsMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Products will appear here once available.'**
+  String get emptyProductsMessage;
+
+  /// No description provided for @errorGeneric.
+  ///
+  /// In en, this message translates to:
+  /// **'Something went wrong'**
+  String get errorGeneric;
+
+  /// No description provided for @errorNetwork.
+  ///
+  /// In en, this message translates to:
+  /// **'Network error. Check your connection.'**
+  String get errorNetwork;
+
+  /// No description provided for @productPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'{price} Toman'**
+  String productPrice(String price);
 }
 
 class _AppLocalizationsDelegate
