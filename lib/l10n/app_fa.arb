@@ -40,5 +40,8 @@
   "shineBorderDemoTitle": "حاشیه درخشان",
   "shineBorderDemoSubtitle": "حاشیه گرادیانی متحرک با رنگ و سرعت قابل تنظیم.",
   "shineBorderCardTitle": "Shine Border",
-  "shineBorderCardDescription": "یک هایلایت شعاعی متحرک دور لبه کارت حرکت می‌کند."
+  "shineBorderCardDescription": "یک هایلایت شعاعی متحرک دور لبه کارت حرکت می‌کند.",
+  "buttonColorfulDemoTitle": "دکمه رنگی",
+  "buttonColorfulDemoSubtitle": "پر کردن گرادیانی نارنجی با حاشیه نازک متحرک و انیمیشن نرم هنگام هاور.",
+  "buttonColorfulLabel": "شروع کنید"
 }

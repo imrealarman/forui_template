@@ -61,5 +61,8 @@
   "shineBorderDemoTitle": "Shine border",
   "shineBorderDemoSubtitle": "Animated gradient border overlay with configurable colors and speed.",
   "shineBorderCardTitle": "Shine Border",
-  "shineBorderCardDescription": "A moving radial highlight travels around the card edge."
+  "shineBorderCardDescription": "A moving radial highlight travels around the card edge.",
+  "buttonColorfulDemoTitle": "Colorful button",
+  "buttonColorfulDemoSubtitle": "Vivid orange gradient fill with a thin animated border and smooth hover motion.",
+  "buttonColorfulLabel": "Get started"
 }

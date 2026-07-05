@@ -144,4 +144,14 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get shineBorderCardDescription =>
       'A moving radial highlight travels around the card edge.';
+
+  @override
+  String get buttonColorfulDemoTitle => 'Colorful button';
+
+  @override
+  String get buttonColorfulDemoSubtitle =>
+      'Vivid orange gradient fill with a thin animated border and smooth hover motion.';
+
+  @override
+  String get buttonColorfulLabel => 'Get started';
 }

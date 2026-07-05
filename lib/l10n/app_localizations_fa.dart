@@ -144,4 +144,14 @@ class AppLocalizationsFa extends AppLocalizations {
   @override
   String get shineBorderCardDescription =>
       'یک هایلایت شعاعی متحرک دور لبه کارت حرکت می‌کند.';
+
+  @override
+  String get buttonColorfulDemoTitle => 'دکمه رنگی';
+
+  @override
+  String get buttonColorfulDemoSubtitle =>
+      'پر کردن گرادیانی نارنجی با حاشیه نازک متحرک و انیمیشن نرم هنگام هاور.';
+
+  @override
+  String get buttonColorfulLabel => 'شروع کنید';
 }

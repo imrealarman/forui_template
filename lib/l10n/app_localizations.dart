@@ -343,6 +343,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'A moving radial highlight travels around the card edge.'**
   String get shineBorderCardDescription;
+
+  /// No description provided for @buttonColorfulDemoTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Colorful button'**
+  String get buttonColorfulDemoTitle;
+
+  /// No description provided for @buttonColorfulDemoSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Vivid orange gradient fill with a thin animated border and smooth hover motion.'**
+  String get buttonColorfulDemoSubtitle;
+
+  /// No description provided for @buttonColorfulLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Get started'**
+  String get buttonColorfulLabel;
 }
 
 class _AppLocalizationsDelegate
